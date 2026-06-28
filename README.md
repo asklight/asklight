@@ -1,5 +1,5 @@
 ## Hi there 👋
-
+[![GitHub Roast 评分徽章](https://githubroast.dev/api/badge/asklight)](https://githubroast.dev/u/asklight)
 <!--
 **asklight/asklight** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
